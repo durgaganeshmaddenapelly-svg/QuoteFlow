@@ -1,0 +1,12 @@
+{
+  "status": "not_calibrated",
+  "fields": {},
+  "table": {
+    "maxRowsFirstPage": 0,
+    "top": 0,
+    "bottom": 0,
+    "rowHeight": 0,
+    "columns": []
+  },
+  "note": "Populate only after measuring the exact supplied master PDF. Do not alter source template."
+}

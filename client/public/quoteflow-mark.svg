@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="QuoteFlow mark">
+  <circle cx="43" cy="43" r="32" fill="none" stroke="#234565" stroke-width="12" stroke-linecap="butt"
+          stroke-dasharray="178 24" transform="rotate(45 43 43)"/>
+  <path d="M59 58 L84 83" fill="none" stroke="#234565" stroke-width="12" stroke-linecap="square"/>
+  <path d="M62 48 H83 L94 59 V91 Q94 96 89 96 H62 Q57 96 57 91 V53 Q57 48 62 48Z" fill="#48A6DF"/>
+  <path d="M83 48 V57 Q83 59 86 59 H94" fill="#A9D9F5"/>
+  <path d="M65 70 H84" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M65 81 H78" stroke="#DDF2FF" stroke-width="5" stroke-linecap="round"/>
+</svg>
